@@ -9,3 +9,7 @@ def contact(request):
 
 def contacts():
     return None
+
+
+# для коммита
+print("Hello from homework!")
